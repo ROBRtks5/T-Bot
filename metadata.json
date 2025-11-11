@@ -1,0 +1,5 @@
+{
+  "name": "T-Bank Trading Bot Dashboard",
+  "description": "An autonomous trading bot dashboard for 'T-Technologies' stock, powered by Google Gemini. It provides real-time market analysis, AI-driven trading decisions, and comprehensive monitoring tools to automate and optimize trading strategies.",
+  "requestFramePermissions": []
+}
